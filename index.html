@@ -6,9 +6,44 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Alina-Maria Barbuta | Portfolio</title>
   <link rel="stylesheet" href="stylesheet/style.css">
+
+  <style>
+    .project-list {
+      max-width: 1000px;
+      margin: 30px auto;
+      line-height: 1.8;
+    }
+
+    .project-item {
+      margin-bottom: 45px;
+    }
+
+    .project-image {
+      display: block;
+      width: 100%;
+      max-width: 850px;
+      height: auto;
+      margin: 20px auto;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    .project-divider {
+      margin: 40px 0;
+      opacity: 0.3;
+    }
+
+    .skills-content {
+      max-width: 900px;
+      margin: 30px auto;
+      line-height: 2;
+    }
+  </style>
 </head>
 
 <body>
+
   <!-- Background Video -->
   <video autoplay muted loop playsinline id="bg-video">
     <source src="video/background.mp4" type="video/mp4">
@@ -30,10 +65,12 @@
   <section id="Home" class="hero">
     <div class="hero-content">
       <h1>Alina-Maria Barbuta</h1>
+
       <p class="quote">
         “The computer is an instrument whose music is ideas.”<br>
         — Alan Kay
       </p>
+
       <p class="intro">
         Code is my way of turning imagination into reality.
         Welcome to my portfolio — a showcase of my creativity,
@@ -47,20 +84,63 @@
     <h2>Slideshow</h2>
 
     <div class="slideshow-container">
-      <div class="slide fade"><img src="images/slide1.jpg" alt="Slide 1"></div>
-      <div class="slide fade"><img src="images/slide2.jpg" alt="Slide 2"></div>
-      <div class="slide fade"><img src="images/slide3.jpg" alt="Slide 3"></div>
-      <div class="slide fade"><img src="images/slide4.jpg" alt="Slide 4"></div>
-      <div class="slide fade"><img src="images/slide5.jpg" alt="Slide 5"></div>
-      <div class="slide fade"><img src="images/slide6.jpg" alt="Slide 6"></div>
-      <div class="slide fade"><img src="images/slide7.jpg" alt="Slide 7"></div>
-      <div class="slide fade"><img src="images/slide8.jpg" alt="Slide 8"></div>
 
-      <!-- Prev/Next Buttons -->
+      <div class="slide fade">
+        <img src="images/slide1.jpg" alt="Portfolio image 1">
+      </div>
+
+      <div class="slide fade">
+        <img src="images/slide2.jpg" alt="Portfolio image 2">
+      </div>
+
+      <div class="slide fade">
+        <img src="images/slide3.jpg" alt="Portfolio image 3">
+      </div>
+
+      <div class="slide fade">
+        <img src="images/slide4.jpg" alt="Portfolio image 4">
+      </div>
+
+      <div class="slide fade">
+        <img src="images/slide5.jpg" alt="Portfolio image 5">
+      </div>
+
+      <div class="slide fade">
+        <img src="images/slide6.jpg" alt="Portfolio image 6">
+      </div>
+
+      <div class="slide fade">
+        <img src="images/slide7.jpg" alt="Portfolio image 7">
+      </div>
+
+      <div class="slide fade">
+        <img src="images/slide8.jpg" alt="Portfolio image 8">
+      </div>
+
+      <!-- Second Year Project Images -->
+      <div class="slide fade">
+        <img src="images/car-insurance.png" alt="Car Insurance Application">
+      </div>
+
+      <div class="slide fade">
+        <img src="images/student-database.png" alt="Student Database using Entity Framework">
+      </div>
+
+      <div class="slide fade">
+        <img src="images/server-time.png" alt="Server Time Application">
+      </div>
+
+      <div class="slide fade">
+        <img src="images/music-web-app.png" alt="Music Web Application">
+      </div>
+
+      <!-- Previous and Next Buttons -->
       <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
       <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
     </div>
 
+    <!-- Slideshow Navigation Dots -->
     <div class="dots-container">
       <span class="dot" onclick="currentSlide(1)"></span>
       <span class="dot" onclick="currentSlide(2)"></span>
@@ -70,13 +150,18 @@
       <span class="dot" onclick="currentSlide(6)"></span>
       <span class="dot" onclick="currentSlide(7)"></span>
       <span class="dot" onclick="currentSlide(8)"></span>
+      <span class="dot" onclick="currentSlide(9)"></span>
+      <span class="dot" onclick="currentSlide(10)"></span>
+      <span class="dot" onclick="currentSlide(11)"></span>
+      <span class="dot" onclick="currentSlide(12)"></span>
     </div>
 
     <!-- Lightbox -->
     <div id="lightbox" class="lightbox">
       <span class="close" onclick="closeLightbox()">&times;</span>
-      <img class="lightbox-content" id="lightbox-img" alt="Enlarged image">
+      <img class="lightbox-content" id="lightbox-img" alt="Enlarged portfolio image">
     </div>
+
   </section>
 
   <!-- About Section -->
@@ -87,32 +172,57 @@
       <img src="images/slide1.jpg" alt="Alina-Maria Barbuta" class="about-img">
 
       <div class="about-text">
+
         <p>
-          I currently work at Amazon and I am a proud mother of two children.
-          My journey into web development started from creativity and curiosity
-          about how code can shape ideas.
+          My name is Alina-Maria Barbuta. I currently work at Amazon
+          and I am a proud mother of two children. I am an aspiring
+          web developer with a passion for creativity, technology
+          and continuous learning.
         </p>
 
         <p>
-          Through my studies with Pitman Training and
+          My journey into web development began with curiosity
+          about how websites are created and how programming
+          can turn ideas into practical solutions.
+          Alongside my work and family responsibilities,
+          I have continued my education with Pitman Training and
           <a href="https://www.learncodinganywhere.com/"
-             target="_blank" rel="noopener noreferrer">The Tech Academy</a>,
-          I have developed skills in both front-end and back-end development.
+             target="_blank"
+             rel="noopener noreferrer">The Tech Academy</a>.
         </p>
 
         <p>
-          During my first year of study, I learned HTML, CSS,
-          JavaScript, Bootstrap and responsive web design.
-          In my second year, I expanded my knowledge through C#,
-          .NET, ASP.NET, SQL and Entity Framework.
+          During my first year of study in 2025, I developed
+          a foundation in front-end development, learning HTML,
+          CSS, JavaScript, Bootstrap and responsive web design.
         </p>
 
         <p>
-          I enjoy learning new technologies, solving problems
-          and turning ideas into practical web applications.
-          I am looking forward to continuing my development
-          and building a career in software and web development.
+          In my second year of study in 2026, I expanded my
+          technical knowledge through C#, .NET Framework,
+          ASP.NET MVC, ASP.NET Core, Razor Pages, SQL Server
+          and Entity Framework.
         </p>
+
+        <p>
+          Through practical assignments, I have gained experience
+          in developing web applications, working with databases,
+          implementing object-oriented programming concepts,
+          debugging code and using Git and GitHub for version control.
+        </p>
+
+        <p>
+          My studies have also strengthened my problem-solving,
+          independent learning and attention to detail.
+          I enjoy challenging myself, learning from mistakes
+          and improving my technical abilities.
+        </p>
+
+        <p>
+          My goal is to continue developing my skills and begin
+          a professional career in web and software development.
+        </p>
+
       </div>
     </div>
   </section>
@@ -121,7 +231,7 @@
   <section id="Skills" class="section dark">
     <h2>Technical Skills</h2>
 
-    <div style="max-width:900px; margin:30px auto; line-height:2;">
+    <div class="skills-content">
 
       <h3>Front-End Development</h3>
       <p>
@@ -148,8 +258,13 @@
 
       <h3>Development Tools</h3>
       <p>
-        Visual Studio, Visual Studio Code, Git, GitHub,
-        Debugging and Troubleshooting
+        Visual Studio, Visual Studio Code, Git and GitHub
+      </p>
+
+      <h3>Professional Skills</h3>
+      <p>
+        Problem-solving, Debugging, Troubleshooting,
+        Independent Learning and Attention to Detail
       </p>
 
     </div>
@@ -159,139 +274,221 @@
   <section id="Projects" class="section">
     <h2>My Projects</h2>
 
-    <div style="max-width:900px; margin:30px auto; line-height:1.8;">
+    <div class="project-list">
 
+      <!-- Second Year Projects -->
       <h2>C# and .NET Development</h2>
+      <p>Web Developer Year 2 - 2026</p>
 
-      <article style="margin-bottom:45px;">
+      <article class="project-item">
         <h3>Car Insurance Application</h3>
+
         <p>
-          An ASP.NET MVC application that calculates car insurance
-          quotes based on user information. It includes a database
-          and an administration page for viewing insurance quotes.
+          An ASP.NET MVC application that calculates monthly
+          car insurance quotes based on user information.
+          The application stores insurance details in a database
+          and includes an administration page for viewing
+          calculated quotes.
         </p>
+
+        <img src="images/car-insurance.png"
+             alt="Car Insurance administration page showing calculated monthly quotes"
+             class="project-image"
+             loading="lazy">
+
+        <p>
+          <strong>Technologies:</strong>
+          C#, ASP.NET MVC, Entity Framework and SQL Server.
+        </p>
+
         <a href="https://github.com/alina91-star/The-Tech-Academy-Basic-C-Sharp-Projects./tree/main/CarInsurance"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank"
+           rel="noopener noreferrer">
           View Project on GitHub
         </a>
       </article>
 
-      <article style="margin-bottom:45px;">
+      <article class="project-item">
+        <h3>Student Database - Entity Framework Code First</h3>
+
+        <p>
+          A C# console application that uses Entity Framework
+          Code First to create a SQL Server database from C#
+          classes and add a student record.
+          The database was verified using SQL Server Object Explorer.
+        </p>
+
+        <img src="images/student-database.png"
+             alt="StudentDatabase in SQL Server showing the inserted student record"
+             class="project-image"
+             loading="lazy">
+
+        <p>
+          <strong>Technologies:</strong>
+          C#, .NET Framework, Entity Framework 6 and SQL Server.
+        </p>
+
+        <a href="https://github.com/alina91-star/The-Tech-Academy-Basic-C-Sharp-Projects./tree/main/StudentCodeFirst"
+           target="_blank"
+           rel="noopener noreferrer">
+          View Project on GitHub
+        </a>
+      </article>
+
+      <article class="project-item">
         <h3>Server Time Application</h3>
+
         <p>
           An ASP.NET Core Razor Pages application that displays
           the current server date and time in the browser.
+          This challenge introduced me to Razor syntax, server-side
+          rendering and the Azure deployment process.
         </p>
-        <a href="https://github.com/alina91-star/The-Tech-Academy-Basic-C-Sharp-Projects./tree/main/ServerTimeApp"
-           target="_blank" rel="noopener noreferrer">
-          View Project on GitHub
-        </a>
-      </article>
 
-      <article style="margin-bottom:45px;">
-        <h3>Student Database - Entity Framework Code First</h3>
+        <img src="images/server-time.png"
+             alt="ASP.NET Core application displaying the current server date and time"
+             class="project-image"
+             loading="lazy">
+
         <p>
-          A C# console application using Entity Framework Code First
-          to create a SQL Server database and add a student record.
-          This project demonstrates database development using C# classes.
+          <strong>Technologies:</strong>
+          C#, ASP.NET Core, Razor Pages and HTML.
         </p>
-        <a href="https://github.com/alina91-star/The-Tech-Academy-Basic-C-Sharp-Projects./tree/main/StudentCodeFirst"
-           target="_blank" rel="noopener noreferrer">
+
+        <a href="https://github.com/alina91-star/The-Tech-Academy-Basic-C-Sharp-Projects./tree/main/ServerTimeApp"
+           target="_blank"
+           rel="noopener noreferrer">
           View Project on GitHub
         </a>
       </article>
 
-      <article style="margin-bottom:45px;">
+      <article class="project-item">
         <h3>Music Web Application</h3>
+
         <p>
           A relaxing music website developed using ASP.NET Core,
           HTML, CSS and JavaScript.
+          The application combines web development with
+          a simple and visually calming user interface.
         </p>
+
+        <img src="images/music-web-app.png"
+             alt="Relax and Unwind Music Web Application interface"
+             class="project-image"
+             loading="lazy">
+
+        <p>
+          <strong>Technologies:</strong>
+          ASP.NET Core, HTML, CSS and JavaScript.
+        </p>
+
         <a href="https://github.com/alina91-star/MusicWebApp"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank"
+           rel="noopener noreferrer">
           View Project on GitHub
         </a>
       </article>
 
-      <article style="margin-bottom:45px;">
+      <article class="project-item">
         <h3>C# Programming Projects</h3>
+
         <p>
-          A collection of programming assignments demonstrating
-          my understanding of C#, object-oriented programming,
-          application development and problem-solving.
+          A collection of assignments completed throughout my
+          C# and .NET studies, covering programming fundamentals,
+          classes, methods, object-oriented programming,
+          inheritance, polymorphism, arrays and lambda expressions.
         </p>
+
         <a href="https://github.com/alina91-star/The-Tech-Academy-Basic-C-Sharp-Projects."
-           target="_blank" rel="noopener noreferrer">
+           target="_blank"
+           rel="noopener noreferrer">
           View All C# Projects
         </a>
       </article>
 
-      <hr style="margin:40px 0; opacity:0.3;">
+      <hr class="project-divider">
 
       <!-- First Year Projects -->
       <h2>Front-End Development</h2>
+      <p>Web Developer Year 1 - 2025</p>
 
-      <article style="margin-bottom:45px;">
+      <article class="project-item">
         <h3>HTML and CSS Projects</h3>
+
         <p>
           A collection of websites and exercises developed using
           HTML and CSS, demonstrating website structure, styling,
           layout and responsive design.
         </p>
+
         <a href="https://github.com/alina91-star/HTML-and-CSS-Projects"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank"
+           rel="noopener noreferrer">
           View Projects on GitHub
         </a>
       </article>
 
-      <article style="margin-bottom:45px;">
+      <article class="project-item">
         <h3>JavaScript Projects</h3>
+
         <p>
           Interactive web projects and programming exercises
-          demonstrating JavaScript fundamentals and dynamic
-          website functionality.
+          demonstrating JavaScript fundamentals and
+          dynamic website functionality.
         </p>
+
         <a href="https://github.com/alina91-star/JavaScript-Projects"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank"
+           rel="noopener noreferrer">
           View Projects on GitHub
         </a>
       </article>
 
-      <article style="margin-bottom:45px;">
+      <article class="project-item">
         <h3>Bootstrap 4 Project</h3>
+
         <p>
-          A web development project built using the Bootstrap
-          framework, focusing on responsive layouts and
-          user interface components.
+          A web development project built using Bootstrap,
+          focusing on responsive layouts and user interface components.
         </p>
+
         <a href="https://github.com/alina91-star/bootstrap4_project"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank"
+           rel="noopener noreferrer">
           View Project on GitHub
         </a>
       </article>
 
-      <article style="margin-bottom:45px;">
+      <article class="project-item">
         <h3>Tech Academy Projects</h3>
+
         <p>
           A collection of web development projects completed
           during my earlier studies.
         </p>
+
         <a href="https://github.com/alina91-star/Tech-Academy-Projects"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank"
+           rel="noopener noreferrer">
           View Projects on GitHub
         </a>
       </article>
 
-      <article style="margin-bottom:30px;">
+      <article class="project-item">
         <h3>Personal Portfolio Website</h3>
+
         <p>
           My personal portfolio was developed using HTML, CSS
           and JavaScript. It includes a background video,
           an interactive slideshow, responsive design and
           links to my software development projects.
+          The portfolio has been updated to reflect my progress
+          across both years of web development studies.
         </p>
+
         <a href="https://github.com/alina91-star/alina91-star.github.io"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank"
+           rel="noopener noreferrer">
           View Source Code on GitHub
         </a>
       </article>
@@ -299,24 +496,28 @@
     </div>
   </section>
 
-  <!-- GitHub + LinkedIn Section -->
+  <!-- GitHub and LinkedIn Section -->
   <section id="GitHub" class="section dark">
     <h2>My Profiles</h2>
 
     <div class="github-container">
+
       <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png"
-           alt="GitHub Logo" class="github-logo">
+           alt="GitHub Logo"
+           class="github-logo">
 
       <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center;">
 
         <a href="https://github.com/alina91-star"
-           target="_blank" rel="noopener noreferrer"
+           target="_blank"
+           rel="noopener noreferrer"
            class="github-button">
           Visit My GitHub
         </a>
 
         <a href="https://www.linkedin.com/in/diac-alina-57989820a/"
-           target="_blank" rel="noopener noreferrer"
+           target="_blank"
+           rel="noopener noreferrer"
            class="github-button">
           View my LinkedIn
         </a>
@@ -342,7 +543,8 @@
     <p>
       &copy; 2026 Alina-Maria Barbuta |
       <a href="https://github.com/alina91-star"
-         target="_blank" rel="noopener noreferrer">GitHub</a>
+         target="_blank"
+         rel="noopener noreferrer">GitHub</a>
     </p>
   </footer>
 
@@ -351,5 +553,6 @@
 
   <!-- JavaScript -->
   <script src="js/main.js"></script>
+
 </body>
 </html>
